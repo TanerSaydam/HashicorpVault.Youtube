@@ -1,5 +1,10 @@
 ﻿# Hashicorp Vault
 
+## Youtube Videosu
+```dash
+https://youtu.be/t-A9WSJ-Eek
+```
+
 ## Docker Development
 ```powershell
 docker run -d --name vault -p 8200:8200 --cap-add=IPC_LOCK -e VAULT_DEV_ROOT_TOKEN_ID=root -e VAULT_ADDR=http://0.0.0.0:8200 hashicorp/vault:latest server -dev
