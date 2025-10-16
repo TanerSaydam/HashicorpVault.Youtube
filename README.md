@@ -1,4 +1,4 @@
-﻿# Hashicorp Vault
+﻿# HashiCorp Vault
 
 ## Youtube Videosu
 ```dash
